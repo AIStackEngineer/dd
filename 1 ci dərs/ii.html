@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <title>Instagram Giriş Ekranı</title>
+    <style>
+        .login-card {
+            width: 100%;
+            max-width: 420px; /* Şəkildəki ideal proporsiyaya uyğun genişlik */
+            margin: 40px auto;
+            font-family: 'Arial', sans-serif;
+            padding: 20px;
+            box-sizing: border-box;
+            text-align: center;
+        }
+
+        /* Başlıq */
+        .login-title {
+            font-size: 22px;
+            font-weight: bold;
+            color: #000000;
+            margin-bottom: 25px;
+            text-align: left;
+        }
+
+        /* İnput qutuları */
+        .input-group {
+            margin-bottom: 15px;
+        }
+
+        .input-field {
+            width: 100%;
+            padding: 16px 20px;
+            font-size: 15px;
+            border: 1.5px solid #dbdbdb;
+            border-radius: 15px;
+            outline: none;
+            box-sizing: border-box;
+            color: #000000;
+            transition: border-color 0.2s ease;
+        }
+
+        /* Aktiv (seçilmiş) inputun mavi kənarı */
+        .input-field:focus {
+            border-color: #0066cc;
+        }
+
+        /* Birinci inputun placeholder yazısının mavi olması üçün */
+        .username-field::placeholder {
+            color: #0066cc; 
+        }
+
+        /* Ümumi Düymə Strukturu */
+        .btn {
+            width: 100%;
+            font-size: 16px;
+            font-weight: bold;
+            padding: 14px 0;
+            border: none;
+            border-radius: 50px;
+            cursor: pointer;
+            box-sizing: border-box;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px; /* İkon ilə mətn arasındakı boşluq */
+            transition: opacity 0.2s ease;
+        }
+
+        .btn:hover {
+            opacity: 0.9;
+        }
+
+        /* Giriş Yap Düyməsi (Mavi) */
+        .login-btn {
+            background-color: #8cbcf4;
+            color: #ffffff;
+            margin-top: 15px;
+            margin-bottom: 20px;
+        }
+
+        /* Şifreni mi unuttun? */
+        .forgot-password {
+            margin-bottom: 40px;
+        }
+
+        .forgot-password a {
+            color: #000000;
+            font-size: 15px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        /* Facebook ilə giriş düyməsi (Ağ fonda, incə boz kənarlı) */
+        .fb-btn {
+            background-color: #ffffff;
+            color: #000000;
+            border: 1px solid #dbdbdb;
+            margin-bottom: 12px;
+        }
+
+        .fb-icon {
+            width: 20px;
+            height: 20px;
+            fill: #1877f2; /* Facebook mavi rəngi */
+        }
+
+        /* Yeni hesap oluştur düyməsi (Mavi kənarlı) */
+        .signup-btn {
+            background-color: #ffffff;
+            color: #0066cc;
+            border: 1px solid #0066cc;
+            margin-bottom: 40px;
+        }
+
+        /* Meta Loqo Hissəsi */
+        .meta-footer {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 5px;
+            color: #0052cc;
+            font-weight: bold;
+            font-size: 17px;
+            letter-spacing: 0.5px;
+            margin-top: 20px;
+        }
+
+        .meta-icon {
+            width: 24px;
+            height: 24px;
+            fill: #0052cc;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="login-card">
+        <h2 class="login-title">Instagram'a Giriş Yap</h2>
+        
+        <div class="input-group">
+            <input type="text" class="input-field username-field" placeholder="Cep telefonu numarası, kullanıcı adı veya e-posta adresi" autofocus>
+        </div>
+        
+        <div class="input-group">
+            <input type="password" class="input-field" placeholder="Şifre">
+        </div>
+        
+        <button class="btn login-btn">Giriş Yap</button>
+        
+        <div class="forgot-password">
+            <a href="#">Şifreni mi unuttun?</a>
+        </div>
+        
+        <button class="btn fb-btn">
+            <svg class="fb-icon" viewBox="0 0 24 24">
+                <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/>
+            </svg>
+            Facebook ile giriş yap
+        </button>
+        
+        <button class="btn signup-btn">Yeni hesap oluştur</button>
+        
+        <div class="meta-footer">
+            <svg class="meta-icon" viewBox="0 0 24 24">
+                <path d="M19.122 6.578c-1.127 0-2.203.582-2.872 1.487-.668-.905-1.745-1.487-2.872-1.487-2.227 0-4.045 1.801-4.045 4.004 0 .428.069.84.195 1.229l-3.321 4.794c-.452-.258-.985-.411-1.56-.411-1.688 0-3.063 1.362-3.063 3.036 0 1.674 1.375 3.036 3.063 3.036 1.689 0 3.063-1.362 3.063-3.036 0-.398-.08-.776-.222-1.12l3.364-4.856c.439.227.943.361 1.483.361 1.126 0 2.202-.582 2.871-1.487.669.905 1.745 1.487 2.872 1.487 2.227 0 4.045-1.801 4.045-4.004s-1.818-4.004-4.045-4.004zm-13.475 12.1c-.694 0-1.258-.559-1.258-1.246s.564-1.246 1.258-1.246c.695 0 1.259.559 1.259 1.246s-.564 1.246-1.259 1.246zm7.228-5.918c-1.22 0-2.213-.984-2.213-2.181s.993-2.181 2.213-2.181c1.22 0 2.213.984 2.213 2.181s-.993 2.181-2.213 2.181zm5.347 0c-1.22 0-2.213-.984-2.213-2.181s.993-2.181 2.213-2.181c1.22 0 2.213.984 2.213 2.181s-.993 2.181-2.213 2.181z"/>
+            </svg>
+            Meta
+        </div>
+    </div>
+
+</body>
+</html>

@@ -1,0 +1,38 @@
+table ,th,td {
+    border: 1px solid black;
+    border-collapse: collapse;
+}
+th {
+    font-size: 15px;
+    padding: 8px;
+    width:120px;
+    background-color: red;
+}
+td{
+    padding:3px;
+    text-align: center;
+}
+.th-1 {
+    background-color:#F593C0
+}
+.th-2 {
+    background-color:#A5CE3A
+}
+.th-3 {
+    background-color:#C180B8
+}
+.th-4 {
+    background-color:#06A6E6
+}
+.data1 {
+    background-color:#FBD6E7;
+}
+.data2 {
+    background-color:#EFF4D8;
+}
+.data3 {
+    background-color:#E8D3E6;
+}
+.data4 {
+    background-color:#D3EEFC;
+}
